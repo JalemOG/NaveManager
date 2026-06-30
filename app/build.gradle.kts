@@ -56,7 +56,7 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     // 1. Room (Para la base de datos local y ultra rápida)
-    val room_version = "2.6.1"
+    val room_version = "2.7.2"
     implementation("androidx.room:room-runtime:$room_version")
     implementation("androidx.room:room-ktx:$room_version")
     ksp("androidx.room:room-compiler:$room_version")
@@ -70,4 +70,6 @@ dependencies {
 // 3. Ktor (El motor de red que usa Supabase para enviar los datos)
     val ktor_version = "2.3.8"
     implementation("io.ktor:ktor-client-android:$ktor_version")
+
+    implementation("androidx.compose.material:material-icons-extended")
 }
